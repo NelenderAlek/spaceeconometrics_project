@@ -1,0 +1,14 @@
+# данные
+data/
+
+# служебное
+.DS_Store
+.venv/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# отчет и презентация
+Отчёт_проект_ПВЗ.docx
+presentation.pdf
+presentation.html
